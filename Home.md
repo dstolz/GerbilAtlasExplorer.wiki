@@ -46,6 +46,12 @@ That is the whole core loop. Everything below is optional.
 | [Working Frame](Working-Frame) | Read from lambda, or from your own tilted frame |
 | [Exporting](Exporting) | PNG, SVG, CSV, and shareable links |
 
+**Contributing**
+
+| Page | What it covers |
+| --- | --- |
+| [Correcting a Region](Correcting-a-Region) | A region drawn wrongly on a plate: how to mark it and what happens next |
+
 **Reference**
 
 | Page | What it covers |
