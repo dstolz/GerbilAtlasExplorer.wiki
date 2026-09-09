@@ -26,6 +26,11 @@ Tick **Measure**, then click two points on the plate. The readout under the imag
 - **from vertical** — the angle of the line off vertical. This is the approach angle a
   straight electrode track between those two points would need in this plane.
 
+![A measured line from the cortical surface down to LEnt](images/measure.png)
+
+*Two clicks on plate 30, from the dorsal surface down toward lateral entorhinal cortex:
+6.04 mm in plane, ΔML +2.46, ΔDV −5.51, 24.0° from vertical.*
+
 **Clear** resets it, as does <kbd>Esc</kbd>. Drag the second point around before you click
 to see the numbers update live.
 
@@ -39,6 +44,12 @@ to see the numbers update live.
 **Landmarks** marks bregma, lambda and the occipital crest on whichever plate their plane
 falls in, and draws the interaural line — solid where it lies in the plane, dashed
 elsewhere as the ear-bar height.
+
+![Plate 23 with bregma, the interaural height and the skull outline](images/landmarks-skull.png)
+
+*Plate 23 is where bregma's plane falls, so bregma is marked on the section itself; the
+interaural line is dashed because its plane is elsewhere, and the height is what is being
+drawn. The olive outline is the CT skull's cut through this plane.*
 
 **The AP of each is the atlas's own printed figure and is exact.** Only the *heights* — and
 the ear canals the interaural line runs between — come off the skull fit, so those inherit

@@ -15,31 +15,22 @@ Nothing you do is sent anywhere. There is no server.
 
 ## The screen
 
-Three regions:
+![The Explorer with MSO selected, its five regions numbered](images/app-overview.png)
 
-```
-┌──────────────────────────────────────────────────────────┐
-│  Gerbil Atlas Explorer            Frame · Auto · About   │  header
-├──────────────────┬───────────────────────────────────────┤
-│  Find a structure│  Plate | Projection | 3D              │
-│  At a coordinate │  Labelled | Nissl | Myelin  · Grey    │  toolbar
-│  Plan a track    │  − 100% + Fit · Coords Grid Scale …   │
-│                  ├───────────────────────────────────────┤
-│  [search box]    │                                       │
-│  system chips    │            the plate                  │  viewer
-│                  │                                       │
-│  result list     │                                       │
-│                  ├───────────────────────────────────────┤
-│  structure card  │  ← anterior  [====slider====] post. → │
-└──────────────────┴───────────────────────────────────────┘
-```
+*The medial superior olive selected: circled on plate 45, with its card under the result list.*
 
-- **Left panel** — how you ask a question. Three modes, switched at the top:
-  *Find a structure*, *At a coordinate*, *Plan a track*.
-- **Right panel** — the answer, drawn. Three views, switched at the top:
-  *Plate*, *Projection*, *3D*.
-- **Header** — *Frame* (where zero is), the theme button (cycles **Auto** → **Light** →
-  **Dark**, and remembers your choice), and *About* (the data, the method, the caveats).
+1. **Header** — *Frame* (where zero is), the theme button (cycles **Auto** → **Light** →
+   **Dark**, and remembers your choice), *Reset* (open the site fresh), and *About* (the
+   data, the method, the caveats).
+2. **Left panel** — how you ask a question. Four modes, switched at the top:
+   *Find a structure*, *At a coordinate*, *Plan a track*, *Notes*. The search box, the
+   system chips and the result list live here, and a selected structure's card opens under
+   them.
+3. **Toolbar** — which view you are in (*Plate* · *Projection* · *3D*), which source is
+   showing (*Labeled* · *Nissl* · *Myelin*), zoom, the two overlays you reach for most
+   (*Coords*, *Grid*), and **Controls**, which opens the rest.
+4. **Viewer** — the answer, drawn. The plate, the projection scatter or the 3-D stack.
+5. **Plate slider** — step or drag through the 62 levels, anterior to posterior.
 
 On a narrow screen the two panels stack, plate first.
 

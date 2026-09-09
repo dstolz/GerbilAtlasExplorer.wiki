@@ -12,6 +12,12 @@ Both are built from data already on the page — nothing extra is downloaded.
 Every located label in the atlas, plotted as a scatter, with your selected structure
 highlighted in blue.
 
+![The sagittal projection with CPu highlighted](images/projection.png)
+
+*Every printed label in the atlas as one scatter, sagittal. The caudate putamen is picked
+out in blue — the run of labels the atlas prints for it, bregma +2.20 to −2.35. The four
+landmark rules are on, and the red guide marks where the plate viewer is sitting.*
+
 Two orientations:
 
 | Button | Plot |
@@ -43,6 +49,17 @@ The 62 plates stacked where they actually sit — each section drawn at its own 
 | **Contours** | The atlas's own drawn boundaries as a stack of sections |
 | **Volume** | The same field, ray-marched as a solid |
 | **Labels** | All **6,220** printed abbreviations as a stereotaxic point cloud |
+
+![The contour stack, cut at the midline](images/view3d-contours.png)
+
+*The 62 drawn sections stacked where they sit, cut at the midline with **Half**. The blue
+dots are the selected structure's printed labels; the blue rectangle is the plate the
+viewer is on.*
+
+![The label cloud](images/view3d-labels.png)
+
+*The same brain as **Labels**: all 6,220 printed abbreviations as a stereotaxic point cloud,
+with the selected structure's own labels in blue.*
 
 The stack is built from **whichever source is selected** above the plate — so you can stack
 the drawings, the Nissl sections or the myelin sections.

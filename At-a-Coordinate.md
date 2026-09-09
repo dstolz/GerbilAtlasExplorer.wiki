@@ -20,6 +20,11 @@ far it sits from your point. Click one to select that structure as usual.
 The line under the fields tells you which plate the AP resolves to, and its bregma — click
 it to go there.
 
+![AP -5.20, ML 2.60, DV -4.30: the nearest labels, ranked](images/at-a-coordinate.png)
+
+*Bregma −5.20, ML 2.60, DV −4.30 resolves to plate 38, where the crosshair is drawn solid.
+The nearest printed labels are listed with their distances — the closest, ECIC, 0.34 mm away.*
+
 ## Picking on the plate instead
 
 **Pick on the plate** arms the plate; your next click on it fills the fields in — **ML and

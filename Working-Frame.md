@@ -18,8 +18,15 @@ The common case: **read from lambda instead of bregma.**
 2. Under **Origin**, set *Zero the readout on* → **lambda**.
 3. **Turn on**.
 
+![The Origin block of the Frame dialog, set to lambda](images/frame-origin.png)
+
 Every coordinate in the app is now measured from lambda, and the readouts say so —
-`lambda −5.79` rather than a bare `AP`.
+`lambda +2.10` rather than a bare `AP`, with the atlas's own figure kept on the line beneath.
+
+![The plate readout with the origin on lambda](images/frame-readout.png)
+
+*The pointer readout under plate 30 with the origin on lambda: `lambda +2.10 · ML −3.95 ·
+DV −0.48`, and the atlas's own reading of the same point on the line under it.*
 
 ### If your zero is not quite on a landmark
 
@@ -36,7 +43,9 @@ Leave them at 0 and zero is the landmark itself.
   two axes the offset is the whole story. Leave DV at 0 to zero on the **brain's dorsal
   surface**, or enter the depth you actually zeroed at.
 - **DV 0 is the brain surface, not skull bregma.** They differ by roughly the skull
-  thickness. Zeroing on bone? Put that in the DV offset.
+  thickness. Zeroing on bone? The **Height** chips beside the offsets carry that difference
+  for you — *dorsal surface +0.00* or *skull surface +0.54* — or put your own figure in the
+  DV offset.
 
 ### Why this one needs no hedging
 

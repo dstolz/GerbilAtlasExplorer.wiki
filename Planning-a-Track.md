@@ -23,6 +23,11 @@ drive from the brain surface.
 
 **Straight down** resets all three.
 
+![The planner form: target, side, angles, offset](images/track-panel.png)
+
+*A plan for the right MSO at 18° of roll. Under the angles are an **Offset** — where to aim
+relative to the printed label — and an optional probe depth and footprint radius.*
+
 ## What you get
 
 | Row | Meaning |
@@ -34,8 +39,16 @@ drive from the brain surface.
 | **Sides** | The vertical drop and the horizontal offset that the track is the hypotenuse of |
 | **Straight down** | What the drive would be on a vertical approach, for comparison |
 
+![The plan: target, approach, entry, drive, and what the track passes through](images/track-plan.png)
+
+*The plan for that approach: an 8.07 mm drive from an entry 2.49 mm across from the target,
+against 7.51 mm straight down — and, under it, every structure the track passes through
+with the depth at which it enters and leaves.*
+
 The header line names the target, the side, the plate it falls on, and how many labels the
-figure came from.
+figure came from. Under the table, **Along the track** lists every structure the track
+crosses with the depth range it spans, so you can read what the electrode goes through on
+its way down.
 
 ## Seeing it
 
@@ -45,6 +58,11 @@ On the plate it is **solid** where it genuinely lies in that section (within hal
 of the plate's AP) and **dashed** where it is only the projection of a track passing in
 front of or behind that plane. An entry or target that is not on the current plate is
 ghosted for the same reason.
+
+![The track drawn on plate 46](images/track-on-plate.png)
+
+*The same track on plate 46: solid where it lies in this section, dotted where it is the
+projection of a track passing in front of or behind the plane.*
 
 **Right-triangle sides** adds the vertical drop and horizontal offset as two legs — what
 you set on the arm before you lower it.

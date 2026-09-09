@@ -5,6 +5,12 @@ brain atlas: **723 structures** across **62 coronal plates**, each with stereota
 coordinates, and each level in all three of the ways the atlas prints it — labelled
 drawing, Nissl, myelin.
 
+![Plate 30 with every region filled, no two that touch alike](images/plate30-colored.png)
+
+*Plate 30 — bregma −2.35 mm — with **Color regions** on at a 40% wash. Eight colors over 111
+regions, chosen so that no two regions that touch are alike; a color names nothing on its own.
+The printed plate is underneath the wash at every setting.*
+
 ### ▶ [Open the Explorer](https://dstolz.github.io/GerbilAtlasExplorer/gerbil_atlas_explorer.html)
 
 Nothing to install, no account, no server. Works offline if you download the file.
@@ -32,7 +38,7 @@ That is the whole core loop. Everything below is optional.
 | --- | --- |
 | [Getting Started](Getting-Started) | Opening it, the three panels, the first things to click |
 | [Finding Structures](Finding-Structures) | Search, system filters, the structure card |
-| [Reading a Plate](Reading-a-Plate) | Labelled / Nissl / Myelin, zoom, hover, overlays |
+| [Reading a Plate](Reading-a-Plate) | Labeled / Nissl / Myelin, zoom, hover, overlays |
 | [Coordinates](Coordinates) | What AP / ML / DV mean here, and what a structure's coordinate is |
 
 **Doing things with it**

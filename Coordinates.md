@@ -56,6 +56,11 @@ hemispheres would otherwise average out to ML 0.
 
 ## Where the ML and DV scale comes from
 
+![Plate 23 with the 1 mm grid, the scale bar and the pointer readout](images/coords-grid.png)
+
+*The 1 mm stereotaxic grid over plate 23, with the scale bar and the pointer readout. ML 0
+is the midline; DV 0 the brain's dorsal surface, so everything below it is negative.*
+
 Each plate carries the atlas's own printed coordinate box (ML ±8 mm, DV +1 to −10 mm), and
 every page was cropped to its own box. That makes one common coordinate space across all
 62 plates and all three sources. Midline structures land within 0.2 mm of ML 0, and

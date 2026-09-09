@@ -5,8 +5,12 @@
 | <kbd>←</kbd> <kbd>→</kbd> | Step through plates — anterior / posterior |
 | <kbd>+</kbd> <kbd>−</kbd> | Zoom the plate in / out |
 | <kbd>0</kbd> | Back to fit |
+| <kbd>Home</kbd> <kbd>End</kbd> | Jump to plate 1 or plate 62 |
 | <kbd>/</kbd> | Jump to the search box (and select what is in it) |
-| <kbd>Esc</kbd> | Drop the selection, or clear a measurement |
+| <kbd>C</kbd> | Open or close the **Controls** panel beside the view |
+| <kbd>F</kbd> | Give the view the whole window, and back |
+| <kbd>?</kbd> | Open **About** |
+| <kbd>Esc</kbd> | Drop the selection, clear a measurement, or close what is open |
 
 ## Mouse
 

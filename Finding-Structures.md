@@ -17,6 +17,12 @@ to the search box.
 Search is case-insensitive and ignores spaces in abbreviations. Partial words work:
 `genic` finds the geniculate nuclei.
 
+![Typing genic lists ten geniculate nuclei](images/find-search.png)
+
+*`genic` finds ten structures across plates 29–36 — every geniculate nucleus the atlas
+indexes, without you having to know which of them is spelt out and which is an
+abbreviation.*
+
 ## Narrowing the list
 
 **System chips** sit under the search box. Click one or more to keep only structures
@@ -48,6 +54,12 @@ The tags, with how many structures carry each:
 
 Filters combine: chips **and** scope **and** the text you typed.
 
+![The auditory chip on: 59 structures over 8 divisions, plates 28-50](images/find-chips.png)
+
+*The **auditory** chip alone: 59 of 724 structures, spanning plates 28–50. With nothing
+typed in the box the list opens grouped by anatomical division; type anything and it
+becomes a flat list of structures.*
+
 ## The result list
 
 Each row is `abbreviation · full name · plate range`. Click a row and two things happen:
@@ -63,13 +75,16 @@ it always tells you how many matched and the plate range they span.
 
 Selecting a structure opens a card under the list:
 
+![The card for the medial superior olive](images/find-card.png)
+
 | Row | What it is |
 | --- | --- |
 | **Plates** | The plate range it is indexed for, and how many plates that is |
 | **Bregma** / **Lambda** / **Interaural** | The same range as an AP span, from each landmark |
-| **Label centre** | The stereotaxic coordinate — AP · ML · DV — the median of its printed labels |
-| **Label extent** | The full ML and DV spread of those labels |
+| **Label center** | The stereotaxic coordinate — AP · ML · DV — the median of its printed labels |
+| **Label spread** | The full ML and DV spread of those labels |
 | **Systems** | The tags it carries |
+| **Divisions** | The anatomical divisions it is filed under — click one to list its siblings |
 
 Under that is a row of **plate-number buttons** — click any one to jump straight to that
 level.
@@ -79,7 +94,7 @@ would otherwise average out to ML 0. With a [working frame](Working-Frame) rotat
 symmetry breaks and the card gives a left and a right line instead, keeping the atlas
 figure beside each.
 
-If a structure has no located label, the *Label centre* and *Label extent* rows are simply
+If a structure has no located label, the *Label center* and *Label spread* rows are simply
 absent rather than showing a made-up number. Twenty of the 723 structures are in that
 state — see [Accuracy and Caveats](Accuracy-and-Caveats).
 

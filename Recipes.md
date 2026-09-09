@@ -31,7 +31,7 @@ whole system's labels are plotted in AP × DV. See
 ---
 
 **Check that a structure's drawn boundary matches the real tissue**
-→ Select it, then switch the plate between **Labelled** and **Nissl**. The circle stays
+→ Select it, then switch the plate between **Labeled** and **Nissl**. The circle stays
 put, because all three sources are registered. See [Reading a Plate](Reading-a-Plate).
 
 ---

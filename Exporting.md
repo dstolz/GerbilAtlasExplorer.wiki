@@ -6,8 +6,8 @@ Four ways to take something out of the app. Everything happens in your browser �
 
 ## PNG — the plate as a picture
 
-**PNG**, on the plate toolbar. Saves the plate exactly as shown: the current source
-(Labelled / Nissl / Myelin), the grey and contrast settings, every overlay that is on, and
+**PNG**, under **Controls → Notes and export**. Saves the plate exactly as shown: the current source
+(Labeled / Nissl / Myelin), the grey and contrast settings, every overlay that is on, and
 a coordinate caption.
 
 Use it when you want the histology in the figure.
@@ -19,6 +19,11 @@ Use it when you want the histology in the figure.
 **SVG**, beside it. Saves the **same sheet**, but the plate is **regional outlines as
 vector paths** instead of a photograph — traced off the printed plate — with whatever
 overlays were showing and the same caption. About 10–80 kB.
+
+![The exported SVG of plate 30, opened in a browser](images/export-svg.png)
+
+*The SVG for plate 30 with DLG selected, the grid and the landmarks on, opened in a browser.
+The section image is not in it — every line is a vector path.*
 
 **The section image is not in the file.** This is the drawing, not the histology.
 
