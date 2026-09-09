@@ -14,9 +14,6 @@
 - [Working Frame](Working-Frame)
 - [Exporting](Exporting)
 
-**Contributing**
-- [Correcting a Region](Correcting-a-Region)
-
 **Reference**
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [Recipes](Recipes)
